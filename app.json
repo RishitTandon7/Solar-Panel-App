@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "SolarPulse Elite",
+    "slug": "solarpulse-elite",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true
+    },
+    "android": {
+      "package": "com.solarpulse.elite"
+    },
+    "web": {
+    },
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "primaryColor": "#00f2ff",
+    "backgroundColor": "#020305"
+  }
+}
